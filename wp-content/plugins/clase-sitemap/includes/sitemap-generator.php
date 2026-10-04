@@ -51,7 +51,7 @@ $tituloblog = get_the_title();
 $publishedblog = get_the_modified_date('Y-m-d\TH:i:s.uP');
 $newstitle = get_field('title');
 
-// Definir las variables dentro de <news:news> según tus necesidades
+// Definir las variables dentro de <news:news> según necesidades
 $publicationElement = $domblog->createElement('news:publication');
 $publicationNameElement = $domblog->createElement('news:name', $tituloblog);
 $publicationLanguageElement = $domblog->createElement('news:language', 'es');

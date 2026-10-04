@@ -59,31 +59,10 @@ function master_seo_meta_tags() {
         <meta name="rating" content="adult">
     <?php endif; ?>
 
-    <!-- Datos estructurados: Organización (global, todas las páginas) -->
-    <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@type": "ProfessionalService",
-      "@id": "https://master-ana-escarcena.test/#organization",
-      "name": "Future",
-      "url": "https://master-ana-escarcena.test",
-      "telephone": "+34 634 50 52 33",
-      "email": "anaescalvarez@gmail.com",
-      "address": {
-        "@type": "PostalAddress",
-        "addressLocality": "Estepona",
-        "addressRegion": "Málaga",
-        "addressCountry": "ES"
-      },
-      "areaServed": { "@type": "City", "name": "Estepona" },
-      "openingHoursSpecification": {
-        "@type": "OpeningHoursSpecification",
-        "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"],
-        "opens": "09:00",
-        "closes": "17:00"
-      }
-    }
-    </script>
+    <?php
+    // Los datos estructurados (JSON-LD) se generan automáticamente desde
+    // el plugin "clase-sitemap" (includes/json.php), no aquí.
+    ?>
     <?php
 }
 

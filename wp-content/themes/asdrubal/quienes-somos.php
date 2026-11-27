@@ -26,6 +26,6 @@ include_once 'header.php';?>
   "worksFor": { "@id": "https://master-ana-escarcena.test/#organization" }
 }
 </script>
-
+<p>Cambio de la web radical</p>
 <?php
 include_once 'footer.php';?>
